@@ -1,0 +1,9 @@
+class: Expense
+table: expense
+fields:
+  groupId: int
+  title: String
+  ### Amount in paise, to avoid decimal rounding errors.
+  amountPaise: int
+  paidBy: String
+  splitBetween: List<String>

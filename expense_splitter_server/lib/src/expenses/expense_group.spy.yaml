@@ -1,0 +1,5 @@
+class: ExpenseGroup
+table: expense_group
+fields:
+  name: String
+  members: List<String>
